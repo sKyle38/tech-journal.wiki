@@ -1,1 +1,0 @@
-Samuel's Tech Journal
