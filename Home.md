@@ -1,1 +1,1 @@
-Welcome to the tech-journal wiki!
+Samuel's Tech Journal NET330
