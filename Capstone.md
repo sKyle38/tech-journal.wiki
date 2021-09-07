@@ -17,3 +17,7 @@ Fairly well sold on the first idea so this is just a back up and comes pretty mu
 As for the place to start I would check various site that index apt groups, such as https://attack.mitre.org/groups/ , before finding individual reports about the apt groups that pique my interest, before finalizing my choice for an apt group <br />
 <br />
 <br />
+***
+**9/6**<br />
+https://app.mindmup.com/map/_free/2021/09/ef1d6bf00f1711ec977077771373a321<br />
+
