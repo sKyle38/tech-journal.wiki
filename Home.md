@@ -1,4 +1,6 @@
-Samuel's Tech Journal Various Classes.
+Samuel's Tech Journal Various Classes
+
+***
 
 * [[SEC335]]
 * [[Capstone]]
