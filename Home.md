@@ -1,4 +1,4 @@
 Samuel's Tech Journal Various Classes.
 
-* [[SYS335]]
+* [[SEC335]]
 * [[Capstone]]
