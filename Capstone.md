@@ -20,4 +20,5 @@ As for the place to start I would check various site that index apt groups, such
 ***
 **9/6**<br />
 https://app.mindmup.com/map/_free/2021/09/ef1d6bf00f1711ec977077771373a321<br />
+https://app.inspace.chat/space/63B61273A38392A199E651A5C1E827EB4A06CC46 Meeting on the 16th @1pm
 
